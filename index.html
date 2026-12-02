@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Barbearia Imperial</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            margin: 0;
+        }
+
+        header {
+            background-color: #222222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .card p {
+            color: #555555;
+        }
+
+        .tag {
+            color: #886600;
+            font-weight: bold;
+        }
+
+        .tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #222222;
+            color: white;
+        }
+
+        #destaque {
+            background-color: #ffe8ad;
+        }
+
+        footer {
+            background-color: #222222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="topo">
+        <div>
+            <h1>Barbearia Imperial</h1>
+            <p>Estilo e qualidade para você!</p>
+
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#recurso">Preços</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="sobre">
+            <h2>Sobre nós</h2>
+
+            <div class="card">
+                <p>Oferecemos cortes de cabelo e serviços
+                    de barba com qualidade e bom atendimento.</p>
+            </div>
+        </section>
+
+        <section id="servicos">
+            <h2>Nossos serviços</h2>
+
+            <article>
+                <div class="card">
+                    <h3>Corte de cabelo</h3>
+                    <p>Cortes modernos e tradicionais.</p>
+                    <span class="tag">R$ 35,00</span>
+                </div>
+            </article>
+
+            <article>
+                <div class="card">
+                    <h3>Barba</h3>
+                    <p>Modelagem e acabamento da barba.</p>
+                    <span class="tag">R$ 25,00</span>
+                </div>
+            </article>
+
+            <article>
+                <div class="card" id="destaque">
+                    <h3>Corte + Barba</h3>
+                    <p>Pacote completo de atendimento.</p>
+                    <span class="tag">R$ 50,00</span>
+                </div>
+            </article>
+        </section>
+
+        <section id="recurso">
+            <h2>Tabela de preços</h2>
+
+            <table class="tabela">
+                <tr>
+                    <th>Serviço</th>
+                    <th>Preço</th>
+                </tr>
+                <tr>
+                    <td>Corte de cabelo</td>
+                    <td>R$ 35,00</td>
+                </tr>
+                <tr>
+                    <td>Barba</td>
+                    <td>R$ 25,00</td>
+                </tr>
+                <tr>
+                    <td>Corte + Barba</td>
+                    <td>R$ 50,00</td>
+                </tr>
+            </table>
+        </section>
+
+        <aside class="card">
+            <h2>Horário de funcionamento</h2>
+            <p>Segunda a sábado, das 9h às 19h.</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Barbearia Imperial - 2026</p>
+    </footer>
+
+</body>
+
+</html>
